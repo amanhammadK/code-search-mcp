@@ -1,12 +1,28 @@
-node_modules/
-dist/
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging / build outputs
 build/
-.env
-*.log
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Test and tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# OS / editor artifacts
 .DS_Store
-coverage/
-.next/
-.cache/
-temp/
-tmp/
-# ci-trigger
+Thumbs.db
+.vscode/
+.idea/
